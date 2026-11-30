@@ -5,6 +5,7 @@
       "@jupyterlite/pyodide-kernel-extension:kernel": {
         "loadPyodideOptions": {
           "packages": [
+            "netcdf4",
             "narwhals",
             "packaging",
             "jsonschema",
