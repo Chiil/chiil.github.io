@@ -44,4 +44,4 @@ pandas
 
 # Python: plotting libraries (optional)
 matplotlib
-plotly
+# plotly
