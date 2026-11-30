@@ -1,16 +1,16 @@
 # Core modules (mandatory)
-jupyterlite-core==0.4.0
-jupyterlab~=4.2.4
-notebook~=7.2.1
+jupyterlite-core==0.8.7
+jupyterlab~=4.6.6
+notebook~=7.6.5
 
 # Python kernel (optional)
-jupyterlite-pyodide-kernel==0.4.1
+jupyterlite-pyodide-kernel==0.8.7
 
 # JavaScript kernel (optional)
 jupyterlite-javascript-kernel==0.3.0
 
 # P5 kernel (optional)
-jupyterlite-p5-kernel==0.1.0
+jupyterlite-p5-kernel==0.3.0
 
 # File download
 jupyterlab-open-url-parameter
@@ -44,4 +44,6 @@ pandas
 
 # Python: plotting libraries (optional)
 matplotlib
-# plotly
+# plotly: installs the JupyterLab renderer; the Python package itself is
+# preloaded into the Pyodide kernel via jupyter-lite.json
+plotly==7.2.0
